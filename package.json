@@ -1,0 +1,23 @@
+{
+  "name": "render-markdown",
+  "version": "1.0.0",
+  "description": "Zero-network markdown-to-HTML renderer with theme support, sidebar TOC, and local dashboard",
+  "type": "module",
+  "bin": {
+    "render-md": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "render": "node cli.mjs"
+  },
+  "keywords": [
+    "markdown",
+    "renderer",
+    "html",
+    "themes",
+    "dashboard",
+    "pi-skill"
+  ],
+  "author": "rk185371",
+  "license": "MIT"
+}
